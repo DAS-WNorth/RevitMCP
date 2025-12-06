@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>RevitBridge</Name>
+    <Assembly>RevitBridge/RevitBridge.dll</Assembly>
+    <FullClassName>RevitBridge.App</FullClassName>
+    <ClientId>d969bed4-9e9f-4b56-9c2b-8b1536d98ba3</ClientId>
+    <VendorId>DASY</VendorId>
+    <VendorDescription>Design Automation Systems Ltd, www.dasys.co.uk</VendorDescription>
+  </AddIn>
+</RevitAddIns>

@@ -1,0 +1,89 @@
+# .NET Build Outputs
+bin/
+obj/
+out/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# Build Results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# MSBuild Binary and Structured Log
+*.binlog
+
+# NuGet Packages
+*.nupkg
+*.snupkg
+**/packages/*
+!**/packages/build/
+*.nuget.props
+*.nuget.targets
+
+# Visual Studio cache/options
+.vs/
+.vscode/
+
+# ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# Rider
+.idea/
+*.sln.iml
+
+# Revit Autosave Files
+# Matches files like filename.0001.rvt, filename.0002.rvt, etc.
+*.[0-9][0-9][0-9][0-9].rvt
+
+# Revit Backup Files
+*.rvt.bak
+*.rfa.bak
+*.rte.bak
+
+# Revit Journal Files
+*.txt
+
+# Revit Local Files (central model files)
+*_backup/
+
+# Windows Thumbnail Cache
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Screenshots (temporary)
+ClaudeImages/*.png
+ClaudeImages/*.jpg
+ClaudeImages/*.bmp
+
+# Temporary files
+*.tmp
+*.temp
+~$*
+
+# Log files
+*.log

@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "RevitMCP": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:52560;http://localhost:52561"
+    }
+  }
+}
